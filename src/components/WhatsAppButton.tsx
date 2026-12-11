@@ -20,7 +20,7 @@ export function WhatsAppButton() {
   const ready = isWhatsAppConfigured();
 
   const base =
-    "fixed bottom-5 right-5 z-40 flex items-center gap-2.5 rounded-full px-4 py-3.5 font-accent text-sm font-semibold shadow-xl transition active:scale-95 sm:px-5";
+    "fixed bottom-5 left-5 z-40 flex items-center gap-2.5 rounded-full px-4 py-3.5 font-accent text-sm font-semibold shadow-xl transition active:scale-95 sm:px-5";
 
   if (ready) {
     return (
