@@ -26,7 +26,12 @@ export const faqItems: FaqItem[] = [
   {
     question: "Como solicitar um orçamento?",
     answer:
-      "Utilize o formulário ou entre em contato pelo WhatsApp quando o número estiver configurado.",
+      "Utilize o formulário do site — ele prepara a mensagem — ou fale direto pelo WhatsApp com a loja.",
+  },
+  {
+    question: "Qual é o horário de funcionamento?",
+    answer:
+      "De segunda a sexta, das 08:45 às 18:00, e aos sábados, das 08:45 às 12:00. Aos domingos a loja está fechada.",
   },
   {
     question: "Preciso informar o modelo do celular?",

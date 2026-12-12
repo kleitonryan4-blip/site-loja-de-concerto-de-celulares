@@ -42,32 +42,44 @@ Também é possível configurar por variáveis de ambiente (ver [`.env.example`]
 - `NEXT_PUBLIC_WHATSAPP_NUMBER` — número no formato `5599999999999` (sobrepõe o arquivo)
 - `NEXT_PUBLIC_SITE_URL` — domínio final em produção (usado em SEO/canonical/sitemap)
 
-### Modo demonstração (atual)
+### Configuração — dados do negócio
 
-Enquanto `whatsapp: ""` e `isDemo: true`:
+**Todo dado comercial fica em um único arquivo:**
+[`src/config/business.ts`](src/config/business.ts). Todos os componentes leem
+daqui — não edite dados espalhados pelo código.
 
-- O formulário de orçamento **não simula envio**: ele prepara a mensagem,
-  mostra o aviso *"Modo demonstração: nada foi enviado"* e oferece o botão
-  **Copiar mensagem** + link para o Instagram.
-- O botão flutuante de WhatsApp indica "Em configuração" e leva à seção de contato.
-- Um aviso no topo do site identifica o protótipo em demonstração.
+Também é possível configurar por variáveis de ambiente (ver [`.env.example`](.env.example)):
+
+- `NEXT_PUBLIC_WHATSAPP_NUMBER` — número no formato `5599999999999` (sobrepõe o arquivo)
+- `NEXT_PUBLIC_SITE_URL` — domínio final em produção (usado em SEO/canonical/sitemap)
+
+### Dados já configurados (perfil oficial WhatsApp Business)
+
+- **WhatsApp:** +55 98 98183-1507 (`5598981831507`)
+- **Horários:** segunda a sexta 08:45–18:00 · sábado 08:45–12:00 · domingo fechado
+- **Google Maps:** [maps.app.goo.gl/4gYXNwTesoGmPbfY6](https://maps.app.goo.gl/4gYXNwTesoGmPbfY6)
+- **E-mail:** mariocelulares08@gmail.com
+- **Instagram:** [@mariocelulares08](https://www.instagram.com/mariocelulares08/)
+
+Com o número configurado, o formulário **abre o WhatsApp com a mensagem pronta**
+(e o selo de demonstração é desativado via `isDemo: false`).
 
 ## Dados pendentes (preenchidos pelo proprietário)
 
 | Campo | Arquivo | Situação atual |
 | --- | --- | --- |
-| `whatsapp` | `src/config/business.ts` | `""` → modo demo |
-| `address` | `src/config/business.ts` | vazio (não inventado) |
+| `whatsapp` | `src/config/business.ts` | ✅ `5598981831507` |
+| `openingHours` | `src/config/business.ts` | ✅ seg–sex 08:45–18:00 · sáb 08:45–12:00 |
+| `googleMapsUrl` | `src/config/business.ts` | ✅ link do Google Maps |
+| `email` | `src/config/business.ts` | ✅ mariocelulares08@gmail.com |
+| `address` | `src/config/business.ts` | vazio (não inventado — usar o Maps) |
 | `neighborhood` | `src/config/business.ts` | vazio |
-| `openingHours` | `src/config/business.ts` | vazio |
-| `googleMapsUrl` | `src/config/business.ts` | vazio |
 | `logo` | `src/config/business.ts` | vazio (usado o logotipo tipográfico) |
 | `siteUrl` | `src/config/business.ts` | vazio (SEO sem canonical/OG url) |
-| `isDemo` | `src/config/business.ts` | `true` → trocar para `false` quando configurado |
+| `isDemo` | `src/config/business.ts` | `false` (contato real configurado) |
 
-Após preencher `whatsapp` (ou definir `NEXT_PUBLIC_WHATSAPP_NUMBER`) e trocar
-`isDemo` para `false`, o formulário passa a abrir o WhatsApp com a mensagem
-pronta e os avisos de demonstração somem automaticamente.
+Para voltar ao modo protótipo com avisos, altere `isDemo` para `true`.
+Para exibir o endereço textual, preencha `address`/`neighborhood`.
 
 ## Estrutura
 
@@ -103,8 +115,12 @@ public/images/            # fotos de banco de imagens (ilustrativas)
 
 - **Instagram:** [@mariocelulares08](https://www.instagram.com/mariocelulares08/)
 - **Localização:** Paço do Lumiar – MA (cidade/estado confirmados)
-- **Não há dados inventados:** endereço, telefone, horários, avaliações e
-  certificações ficam vazios até o proprietário preencher.
+- **WhatsApp:** +55 98 98183-1507 (perfil oficial)
+- **Horários:** segunda a sexta 08:45–18:00 · sábado 08:45–12:00 · domingo fechado
+- **Google Maps:** [link oficial](https://maps.app.goo.gl/4gYXNwTesoGmPbfY6)
+- **E-mail:** mariocelulares08@gmail.com
+- **Não há dados inventados:** endereço textual, avaliações e certificações
+  permanecem vazios até o proprietário preencher.
 
 ## Imagens
 

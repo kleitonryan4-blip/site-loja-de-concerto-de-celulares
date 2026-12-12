@@ -11,6 +11,23 @@ export function isWhatsAppConfigured(): boolean {
 }
 
 /**
+ * Formata o número configurado para exibição: "+55 (98) 98183-1507".
+ * Retorna string vazia quando não há número.
+ */
+export function formatPhoneNumber(value: string = whatsappNumber): string {
+  const n = sanitizePhone(value);
+  if (n.length < 12) return "";
+  const countryCode = n.slice(0, 2);
+  const ddd = n.slice(2, 4);
+  const subscriber = n.slice(4);
+  const grouped =
+    subscriber.length === 9
+      ? `${subscriber.slice(0, 5)}-${subscriber.slice(5)}`
+      : `${subscriber.slice(0, 4)}-${subscriber.slice(4)}`;
+  return `+${countryCode} (${ddd}) ${grouped}`;
+}
+
+/**
  * Monta o link de conversa do WhatsApp com a mensagem personalizada.
  * Retorna string vazia quando o número ainda não foi configurado.
  */
