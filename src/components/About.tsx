@@ -6,10 +6,10 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { businessConfig, locationLabel } from "@/config/business";
 
 const knownFacts = [
-  "Assistência técnica para smartphones Apple e Android.",
-  "Reparos em placas, microsoldagem e troca de componentes.",
-  `Atendimento em ${locationLabel}.`,
-  `Perfil oficial no Instagram: ${businessConfig.instagram}.`,
+  "Assistimos smartphones Apple e Android.",
+  "Fazemos reparo de placas, microsoldagem e troca de componentes.",
+  `Atendemos em ${locationLabel}.`,
+  `Siga a gente no Instagram: ${businessConfig.instagram}.`,
 ];
 
 /** Seção institucional — apenas informações confirmadas. */
@@ -25,13 +25,13 @@ export function About() {
 
           <Reveal delay={0.1}>
             <p className="mt-5 text-base leading-relaxed text-ink/70 sm:text-lg">
-              A Mario Celulares é uma assistência técnica voltada à manutenção e
-              reparação de smartphones Apple e Android, com serviços que incluem
-              troca de componentes, diagnóstico e reparos especializados.
+              Aqui na Mario Celulares a gente cuida de smartphone Apple e
+              Android: troca de componentes, diagnóstico e conserto de aparelho
+              que parou de funcionar.
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink/70 sm:text-lg">
-              Conheça os serviços e entre em contato para consultar as
-              possibilidades de atendimento para seu aparelho.
+              Dá uma olhada nos serviços e chama a gente — a gente vê junto o
+              que dá para fazer no seu aparelho.
             </p>
 
             <ul className="mt-7 space-y-3">
@@ -105,8 +105,8 @@ export function About() {
           </div>
           <p className="mt-3 flex items-center gap-1.5 font-accent text-xs text-ink/45">
             <MapPin aria-hidden className="h-3.5 w-3.5 text-orange" />
-            Imagens ilustrativas de exemplo — a foto do técnico e da bancada da
-            Mario Celulares serão adicionadas depois.
+            Por enquanto são fotos de exemplo. Em breve entram as fotos reais
+            da minha bancada.
           </p>
         </Reveal>
       </div>

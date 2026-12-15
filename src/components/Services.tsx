@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Info } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { services, type Service } from "@/data/services";
@@ -33,10 +33,10 @@ export function Services() {
         <SectionHeading
           eyebrow="Serviços"
           title="O que fazemos pelo seu aparelho"
-          description="Serviços de assistência técnica para smartphones Apple e Android. A disponibilidade de cada serviço para o seu modelo é confirmada diretamente com o técnico."
+          description="Fazemos conserto de smartphone Apple e Android. A disponibilidade para o seu modelo a gente confirma direto com você, no WhatsApp."
         />
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service, index) => (
             <Reveal key={service.id} className="h-full" delay={(index % 4) * 0.07}>
               <article className="group flex h-full flex-col rounded-2xl border border-ink/10 bg-mist p-6 transition duration-300 hover:-translate-y-1.5 hover:border-orange hover:bg-white hover:shadow-xl hover:shadow-orange/10">
@@ -64,12 +64,6 @@ export function Services() {
             </Reveal>
           ))}
         </div>
-
-        <p className="mt-8 flex items-start gap-2 rounded-xl bg-mist px-4 py-3 text-sm leading-relaxed text-ink/60">
-          <Info aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-orange" />
-          Nenhum serviço é confirmado automaticamente pelo site: compatibilidade,
-          prazos e valores são avaliados pelo técnico após o contato.
-        </p>
       </div>
     </section>
   );

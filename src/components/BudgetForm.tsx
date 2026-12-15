@@ -35,8 +35,8 @@ const initialForm: BudgetFormData = {
 
 const steps = [
   "Preencha os dados do aparelho e do problema.",
-  "O site prepara uma mensagem personalizada.",
-  "O técnico avalia e confirma o atendimento.",
+  "O site monta uma mensagem pronta para você.",
+  "A gente avalia e confirma o atendimento.",
 ];
 
 const labelClass = "block font-accent text-sm font-semibold text-ink";
@@ -204,7 +204,7 @@ export function BudgetForm() {
             eyebrow="Orçamento"
             title="Solicite seu orçamento"
             tone="dark"
-            description="Preencha os dados abaixo. O site prepara uma mensagem com as suas informações para o contato com a Mario Celulares."
+            description="Preencha os dados abaixo. O site monta a mensagem com as suas informações e já abre o WhatsApp para você falar com a gente."
           />
 
           <Reveal delay={0.1}>
@@ -223,8 +223,8 @@ export function BudgetForm() {
 
             <p className="mt-8 flex items-start gap-2.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3.5 text-sm leading-relaxed text-white/60">
               <Info aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-orange" />
-              O site não confirma orçamentos nem agenda serviços. A avaliação, os
-              prazos e os valores são combinados diretamente com o técnico.
+              O site não confirma orçamentos nem agenda serviços. Prazo e valor
+              a gente combina direto com você, depois da avaliação.
             </p>
           </Reveal>
         </div>
@@ -485,8 +485,8 @@ export function BudgetForm() {
                     </p>
                     <p className="mt-2 text-sm leading-relaxed text-ink/65">
                       Envie a mensagem na janela do WhatsApp. A avaliação, o
-                      orçamento e a confirmação do serviço são feitos
-                      diretamente com o técnico.
+                      orçamento e a confirmação do serviço a gente faz direto
+                      com você.
                     </p>
                   </div>
                 </motion.div>

@@ -41,16 +41,6 @@ section[id] {
   outline-offset: 2px;
 }
 
-/* Faixa animada de serviços no hero */
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
 /* Respeita a preferência do usuário por movimento reduzido */
 @media (prefers-reduced-motion: reduce) {
   html {

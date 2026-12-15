@@ -43,9 +43,9 @@ export default function PrivacidadePage() {
         automaticamente.
       </p>
       <p>
-        Enquanto o número de WhatsApp da loja não estiver configurado, o site
-        funciona em modo demonstrativo: a mensagem é exibida na tela para você
-        copiar, e nenhuma informação sai do seu dispositivo.
+        Se o número de WhatsApp da loja não estiver disponível, o site mostra a
+        mensagem na tela para você copiar — nenhuma informação sai do seu
+        dispositivo.
       </p>
       <p>
         Quando você envia uma mensagem pelo WhatsApp, os dados passam a ser

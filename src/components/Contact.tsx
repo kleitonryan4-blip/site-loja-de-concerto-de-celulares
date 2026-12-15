@@ -18,7 +18,7 @@ export function Contact() {
   const whatsappReady = isWhatsAppConfigured();
 
   return (
-    <section id="contato" className="relative overflow-hidden bg-ink py-20 lg:py-28">
+    <section id="contato" className="relative overflow-hidden bg-ink pb-10 pt-20 lg:pb-12 lg:pt-28">
       <div
         aria-hidden
         className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-orange/15 blur-[130px]"
@@ -29,7 +29,7 @@ export function Contact() {
           eyebrow="Contato"
           title="Fale com a Mario Celulares"
           tone="dark"
-          description="Escolha o canal que preferir. O orçamento é combinado diretamente com o técnico."
+          description="Escolha o canal que você preferir. O orçamento a gente combina direto com o técnico."
           align="center"
         />
 
@@ -51,8 +51,7 @@ export function Contact() {
                 {businessConfig.instagram}
               </p>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-white/50">
-                Acompanhe o trabalho e envie uma mensagem direto pelo perfil
-                oficial.
+                Siga o nosso trabalho e manda uma mensagem direto por aqui.
               </p>
               <span className="mt-5 inline-flex items-center gap-1.5 font-accent text-sm font-semibold text-orange">
                 Abrir Instagram
@@ -78,7 +77,7 @@ export function Contact() {
               <p className="mt-3 flex-1 text-sm leading-relaxed text-white/50">
                 {businessConfig.address
                   ? businessConfig.address
-                  : "Atendemos em Paço do Lumiar – MA. O endereço completo é confirmado no Google Maps."}
+                  : "Atendemos em Paço do Lumiar – MA. O endereço completo é no Google Maps."}
               </p>
               {businessConfig.googleMapsUrl ? (
                 <a
@@ -108,8 +107,8 @@ export function Contact() {
                     {formatPhoneNumber()}
                   </p>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-white/50">
-                    Envie uma mensagem com o modelo do aparelho e o problema
-                    apresentado.
+                    Manda o modelo do aparelho e o problema que está dando. A
+                    gente responde por aqui.
                   </p>
                   <a
                     href={buildWhatsAppUrl(genericWhatsAppMessage)}
@@ -147,10 +146,10 @@ export function Contact() {
           <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-2xl border border-orange/30 bg-orange/10 p-6 sm:flex-row">
             <div>
               <h3 className="font-heading text-lg font-bold text-white">
-                Prefere detalhar o problema agora?
+                Quer detalhar o problema agora?
               </h3>
               <p className="mt-1 text-sm text-white/60">
-                Preencha o formulário e prepare a mensagem em poucos passos.
+                Preencha o formulário e monte a mensagem em poucos passos.
               </p>
             </div>
             <a
@@ -191,3 +190,4 @@ export function Contact() {
     </section>
   );
 }
+

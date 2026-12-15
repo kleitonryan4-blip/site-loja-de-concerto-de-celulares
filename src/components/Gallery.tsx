@@ -36,7 +36,7 @@ const galleryItems: GalleryItem[] = [
   },
   {
     src: "/images/gallery/gallery-microsoldagem.jpg",
-    alt: "Reparo detalhado na placa eletrónica de um smartphone",
+    alt: "Reparo detalhado na placa eletrônica de um smartphone",
     caption: "Microsoldagem",
   },
   {
@@ -113,7 +113,7 @@ export function Gallery() {
         <SectionHeading
           eyebrow="Trabalhos"
           title="Trabalhos e atendimentos"
-          description="Momentos de bancada dos principais tipos de reparo: telas, baterias, placas, microsoldagem, conectores e manutenção."
+          description="Momentos da bancada dos principais consertos: telas, baterias, placas, microsoldagem, conectores e manutenção."
         />
 
         <Reveal delay={0.1}>
@@ -123,10 +123,10 @@ export function Gallery() {
               className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-orange"
             />
             <strong className="font-accent font-semibold">
-              Fotografias ilustrativas de exemplo.
+              Fotos de exemplo por enquanto.
             </strong>{" "}
-            Elas não representam trabalhos realizados e serão substituídas por
-            registros reais da Mario Celulares.
+            Aqui ainda não são trabalhos meus — quando tiver as fotos reais da
+            bancada, eu troco todas.
           </p>
         </Reveal>
 

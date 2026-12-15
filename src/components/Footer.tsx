@@ -15,7 +15,7 @@ const footerNav = [
   { label: "Serviços", href: "#servicos" },
   { label: "Sobre", href: "#sobre" },
   { label: "Trabalhos", href: "#trabalhos" },
-  { label: "Perguntas frequentes", href: "#faq" },
+  { label: "Dúvidas", href: "#faq" },
   { label: "Contato", href: "#contato" },
 ];
 
@@ -31,8 +31,8 @@ export async function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
-              Assistência técnica especializada para smartphones Apple e
-              Android, com diagnóstico, manutenção e reparos.
+              Conserto especializado em smartphones Apple e Android, com
+              diagnóstico, manutenção e reparos.
             </p>
             {businessConfig.isDemo ? (
               <p className="mt-4 inline-flex rounded-lg border border-dashed border-orange/40 px-3 py-1.5 font-accent text-[11px] uppercase tracking-wide text-orange/80">

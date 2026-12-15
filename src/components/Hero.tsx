@@ -5,17 +5,6 @@ import { motion } from "motion/react";
 import { ArrowRight, CircuitBoard, MapPin, Smartphone } from "lucide-react";
 import { businessConfig, locationLabel } from "@/config/business";
 
-const tickerItems = [
-  "Troca de tela",
-  "Troca de bateria",
-  "Conector de carga",
-  "Reparo em placas",
-  "Microsoldagem",
-  "Câmeras",
-  "Software",
-  "Manutenção geral",
-];
-
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export function Hero() {
@@ -30,7 +19,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-ink pb-0 pt-28 sm:pt-32 lg:pt-40"
+      className="relative overflow-hidden bg-ink pb-16 pt-28 sm:pt-32 lg:pt-40"
     >
       {/* Fundo tecnológico: grade sutil + brilhos laranja */}
       <div
@@ -81,8 +70,8 @@ export function Hero() {
             {...enter(0.2)}
             className="mt-5 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg"
           >
-            Assistência técnica especializada para smartphones Apple e Android.
-            Diagnóstico, manutenção e reparos para ajudar seu aparelho a voltar a
+            Assistência técnica especializada para smartphones Apple e Android:
+            diagnóstico, manutenção e conserto para o seu aparelho voltar a
             funcionar.
           </motion.p>
 
@@ -158,26 +147,6 @@ export function Hero() {
             </div>
           </div>
         </motion.div>
-      </div>
-
-      {/* Faixa dinâmica de serviços */}
-      <div className="relative mt-14 overflow-hidden border-t border-white/10 bg-ink/70 py-3.5">
-        <div className="flex w-max animate-[marquee_30s_linear_infinite] motion-reduce:animate-none">
-          {[0, 1].map((copy) => (
-            <ul
-              key={copy}
-              aria-hidden={copy === 1}
-              className="flex shrink-0 items-center gap-8 pr-8 font-accent text-[11px] font-semibold uppercase tracking-[0.22em] text-white/50"
-            >
-              {tickerItems.map((item) => (
-                <li key={item} className="flex items-center gap-8">
-                  {item}
-                  <span aria-hidden className="h-1 w-1 rounded-full bg-orange" />
-                </li>
-              ))}
-            </ul>
-          ))}
-        </div>
       </div>
     </section>
   );

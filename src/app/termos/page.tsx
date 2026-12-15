@@ -41,11 +41,10 @@ export default function TermosPage() {
 
       <h2>4. Demonstração</h2>
       <p>
-        Enquanto os dados de contato da loja (WhatsApp, endereço e horários)
-        não forem informados, o site pode ser apresentado em modo
-        demonstração, com identificação visível. Nesse estado, o formulário
-        apenas exibe a mensagem pronta para cópia, sem simular o envio de
-        solicitações.
+        Se o número de WhatsApp da loja não estiver disponível, o site pode ser
+        apresentado em modo demonstração, com identificação visível. Nesse
+        estado, o formulário apenas exibe a mensagem pronta para cópia, sem
+        simular o envio de solicitações.
       </p>
 
       <h2>5. Uso adequado</h2>

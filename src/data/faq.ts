@@ -4,43 +4,33 @@ export type FaqItem = {
 };
 
 /**
- * Perguntas frequentes — respostas baseadas apenas nas informações
- * confirmadas do perfil oficial da Mario Celulares.
+ * Perguntas frequentes — respostas na voz da Mario Celulares,
+ * conversando direto com o cliente.
  */
 export const faqItems: FaqItem[] = [
   {
-    question: "A Mario Celulares atende iPhone?",
+    question: "Vocês atendem iPhone?",
     answer:
-      "O perfil apresenta atendimento a aparelhos Apple e Android. Consulte a disponibilidade para seu modelo.",
+      "Atendemos sim! Trabalhamos com aparelhos Apple e Android. Manda o modelo do seu celular que a gente confirma a disponibilidade.",
   },
   {
-    question: "Realiza troca de telas?",
+    question: "Fazem troca de telas?",
     answer:
-      "O serviço está entre os serviços apresentados. Consulte a compatibilidade e disponibilidade.",
+      "Fazemos. A troca de tela é um dos serviços mais pedidos aqui. A gente confirma a compatibilidade para o seu modelo antes de começar.",
   },
   {
-    question: "Realiza reparos em placas?",
+    question: "Fazem reparo em placa?",
     answer:
-      "O perfil apresenta serviços especializados em reparos de placas e microsoldagem.",
+      "Fazemos sim. É com a gente mesmo: reparo de placas e microsoldagem, sempre avaliando o aparelho antes de orçar.",
   },
   {
-    question: "Como solicitar um orçamento?",
+    question: "Como peço um orçamento?",
     answer:
-      "Utilize o formulário do site — ele prepara a mensagem — ou fale direto pelo WhatsApp com a loja.",
-  },
-  {
-    question: "Qual é o horário de funcionamento?",
-    answer:
-      "De segunda a sexta, das 08:45 às 18:00, e aos sábados, das 08:45 às 12:00. Aos domingos a loja está fechada.",
+      "É simples: preencha o formulário do site — ele monta a mensagem para você — ou chame no WhatsApp e fala direto com a gente.",
   },
   {
     question: "Preciso informar o modelo do celular?",
     answer:
-      "Sim. Essa informação ajuda a compreender melhor o problema apresentado.",
-  },
-  {
-    question: "O orçamento é confirmado pelo site?",
-    answer:
-      "Não. O site prepara o contato. A avaliação e a confirmação são realizadas diretamente pelo técnico.",
+      "Precisa, sim. Com a marca e o modelo a gente entende melhor o problema e já diz o que dá para fazer no seu aparelho.",
   },
 ];

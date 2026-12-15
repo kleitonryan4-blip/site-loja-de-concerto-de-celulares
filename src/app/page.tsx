@@ -1,6 +1,5 @@
 import { BudgetForm } from "@/components/BudgetForm";
 import { Contact } from "@/components/Contact";
-import { Differentials } from "@/components/Differentials";
 import { FAQ } from "@/components/FAQ";
 import { Gallery } from "@/components/Gallery";
 import { Hero } from "@/components/Hero";
@@ -63,7 +62,6 @@ export default function Home() {
         }}
       />
       <Hero />
-      <Differentials />
       <Services />
       <BudgetForm />
       <About />

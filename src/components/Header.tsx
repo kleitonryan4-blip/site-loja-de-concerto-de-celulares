@@ -3,22 +3,17 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, Menu, X } from "lucide-react";
-import { InstagramIcon, WhatsAppIcon } from "@/components/BrandIcons";
+import { InstagramIcon } from "@/components/BrandIcons";
 import { Logo } from "@/components/Logo";
 import { businessConfig } from "@/config/business";
 import { cn, scrollToId } from "@/lib/ui";
-import {
-  genericWhatsAppMessage,
-  isWhatsAppConfigured,
-  openWhatsApp,
-} from "@/lib/whatsapp";
 
 const navLinks = [
   { label: "Início", href: "#inicio" },
   { label: "Serviços", href: "#servicos" },
   { label: "Sobre", href: "#sobre" },
   { label: "Trabalhos", href: "#trabalhos" },
-  { label: "Perguntas frequentes", href: "#faq" },
+  { label: "Dúvidas", href: "#faq" },
   { label: "Contato", href: "#contato" },
 ] as const;
 
@@ -28,7 +23,6 @@ const iconButton =
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const whatsappReady = isWhatsAppConfigured();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -105,17 +99,6 @@ export function Header() {
               <InstagramIcon className="h-5 w-5" />
             </a>
 
-            {whatsappReady ? (
-              <button
-                type="button"
-                onClick={() => openWhatsApp(genericWhatsAppMessage)}
-                className="hidden h-10 items-center gap-2 rounded-full bg-[#25D366] px-4 font-accent text-sm font-semibold text-ink transition hover:brightness-110 sm:flex"
-              >
-                <WhatsAppIcon className="h-4.5 w-4.5" />
-                <span className="hidden md:inline">WhatsApp</span>
-              </button>
-            ) : null}
-
             <button
               type="button"
               onClick={goToBudget}
@@ -181,25 +164,6 @@ export function Header() {
                 Solicitar orçamento
                 <ArrowRight className="h-4 w-4" />
               </button>
-
-              {whatsappReady ? (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMenuOpen(false);
-                    openWhatsApp(genericWhatsAppMessage);
-                  }}
-                  className="mt-2 flex h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] font-accent text-sm font-semibold text-ink transition hover:brightness-110"
-                >
-                  <WhatsAppIcon className="h-5 w-5" />
-                  Falar no WhatsApp
-                </button>
-              ) : (
-                <p className="mt-3 rounded-xl border border-dashed border-white/15 px-4 py-3 text-center font-accent text-xs leading-relaxed text-white/45">
-                  WhatsApp em configuração — por enquanto, use o formulário ou
-                  o Instagram.
-                </p>
-              )}
             </nav>
           </motion.div>
         ) : null}

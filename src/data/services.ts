@@ -32,14 +32,14 @@ export const services: Service[] = [
     formValue: "Troca de tela",
     name: "Troca de telas",
     description:
-      "Substituição de telas danificadas, conforme compatibilidade e disponibilidade.",
+      "Substituímos a tela danificada do seu aparelho, conforme compatibilidade e disponibilidade.",
     icon: Smartphone,
   },
   {
     id: "bateria",
     formValue: "Troca de bateria",
     name: "Troca de baterias",
-    description: "Avaliação e substituição de baterias.",
+    description: "Avaliamos e trocamos a bateria quando ela já não segura carga.",
     icon: BatteryCharging,
   },
   {
@@ -47,7 +47,7 @@ export const services: Service[] = [
     formValue: "Conector de carga",
     name: "Conector de carga",
     description:
-      "Diagnóstico e reparação de problemas relacionados ao carregamento.",
+      "Diagnosticamos e consertamos problemas de carregamento do aparelho.",
     icon: PlugZap,
   },
   {
@@ -55,15 +55,14 @@ export const services: Service[] = [
     formValue: "Reparo em placa",
     name: "Reparo em placas",
     description:
-      "Reparação especializada de componentes eletrónicos e microsoldagem.",
+      "Conserto especializado de componentes eletrônicos e microsoldagem.",
     icon: CircuitBoard,
   },
   {
     id: "camera",
     formValue: "Câmera",
     name: "Câmeras",
-    description:
-      "Avaliação e reparação de problemas relacionados às câmeras.",
+    description: "Avaliamos e consertamos problemas nas câmeras do seu celular.",
     icon: Camera,
   },
   {
@@ -71,21 +70,21 @@ export const services: Service[] = [
     formValue: "Software",
     name: "Software e sistema",
     description:
-      "Diagnóstico e manutenção de problemas relacionados ao sistema operacional.",
+      "Diagnosticamos e resolvemos problemas de sistema e software.",
     icon: MonitorSmartphone,
   },
   {
     id: "manutencao",
     formValue: "Manutenção geral",
     name: "Manutenção geral",
-    description: "Avaliação técnica de smartphones.",
+    description: "Avaliação técnica completa do seu smartphone.",
     icon: Wrench,
   },
   {
     id: "marcas",
     name: "Atendimento Apple e Android",
     description:
-      "Atendimento a diferentes marcas e modelos, conforme disponibilidade dos serviços.",
+      "Atendemos diferentes marcas e modelos, conforme a disponibilidade de cada serviço.",
     icon: Layers,
   },
 ];

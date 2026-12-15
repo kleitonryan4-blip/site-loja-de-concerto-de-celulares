@@ -18,7 +18,7 @@ export function FAQ() {
         <SectionHeading
           eyebrow="Perguntas frequentes"
           title="Dúvidas frequentes"
-          description="Respostas diretas sobre os serviços e sobre como funciona a solicitação de orçamento."
+          description="Respostas diretas, do jeito que a gente fala na loja. Se ficar alguma dúvida, é só mandar uma mensagem."
           align="center"
         />
 
