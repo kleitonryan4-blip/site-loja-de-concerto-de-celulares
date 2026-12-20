@@ -1,5 +1,3 @@
-"use cache";
-
 import Link from "next/link";
 import { InstagramIcon, WhatsAppIcon } from "@/components/BrandIcons";
 import { Logo } from "@/components/Logo";

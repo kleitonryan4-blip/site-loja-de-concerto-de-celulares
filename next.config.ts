@@ -7,6 +7,9 @@ import type { NextConfig } from "next";
  */
 const isProduction = process.env.NODE_ENV === "production";
 
+/** Export estático (HTML puro) quando NEXT_STATIC_EXPORT=1. */
+const isExport = process.env.NEXT_STATIC_EXPORT === "1";
+
 const contentSecurityPolicy = [
   "default-src 'self'",
   isProduction
@@ -41,10 +44,17 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components e Partial Prefetching não são compatíveis com
+  // `output: "export"` (docs/app/guides/static-exports.md) — mantidos
+  // desligados para o build normal e o export usarem o mesmo código.
+  cacheComponents: false,
+  partialPrefetching: false,
   poweredByHeader: false,
   reactStrictMode: true,
+  // Export estático: NEXT_STATIC_EXPORT=1 gera HTML puro em `out/`.
+  ...(isExport
+    ? { output: "export" as const, images: { unoptimized: true } }
+    : {}),
   turbopack: {
     rules: {
       "*.css": {
@@ -53,12 +63,16 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  headers: async () => [
-    {
-      source: "/:path*",
-      headers: securityHeaders,
-    },
-  ],
+  ...(isExport
+    ? {}
+    : {
+        headers: async () => [
+          {
+            source: "/:path*",
+            headers: securityHeaders,
+          },
+        ],
+      }),
 };
 
 export default nextConfig;
